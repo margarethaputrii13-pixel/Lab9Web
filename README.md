@@ -48,31 +48,32 @@ Membangun aplikasi web berbasis PHP dengan arsitektur modular yang memisahkan ta
 ## Dokumentasi Screenshot
 
 ### 1. Struktur Direktori
-<img width="1470" height="956" alt="1" src="https://github.com/user-attachments/assets/06176eab-177b-4357-9334-a9fb6b1f2dc2" />
-
+<img width="1250" height="736" alt="1" src="https://github.com/user-attachments/assets/0ddca02b-4222-471a-9635-085d13b1e634" />
 
 ### 2. Template Multi-Halaman
-<img width="1470" height="956" alt="2a" src="https://github.com/user-attachments/assets/9bd0f8e4-36d7-4ae3-bed9-8d5f068ac93b" />
+<img width="1269" height="674" alt="2a" src="https://github.com/user-attachments/assets/1e33f2f4-edf3-489c-9299-2eff3b6eb33b" />
 
-<img width="1470" height="956" alt="2b" src="https://github.com/user-attachments/assets/3740f991-2f18-41f4-a07c-6613b6c10479" />
+<img width="1461" height="524" alt="2b" src="https://github.com/user-attachments/assets/4ad63caf-3097-4d31-ae00-bc1ca0c6f963" />
+
 
 ### 3. Library Function
-<img width="1470" height="956" alt="3a" src="https://github.com/user-attachments/assets/7c687307-59eb-4fbc-87f7-6b184cb8628c" />
+<img width="1288" height="716" alt="3a" src="https://github.com/user-attachments/assets/cd54eb6a-ee57-42f6-a39e-22e44d3e83eb" />
 
-<img width="1470" height="956" alt="3b" src="https://github.com/user-attachments/assets/da2bbaf9-4d88-43a9-87d0-054d065f5032" />
+<img width="1459" height="525" alt="3b" src="https://github.com/user-attachments/assets/8f07cb70-0c26-4ca4-ad65-1bfbe8ae1f04" />
 
 
 ### 4. Routing & Halaman 404
-<img width="1470" height="956" alt="4b" src="https://github.com/user-attachments/assets/9f0b9a90-a067-4b8c-99a0-641435125446" />
+<img width="1217" height="727" alt="4a" src="https://github.com/user-attachments/assets/ce0c37ba-e2c0-45e4-af30-9ce829789594" />
 
-<img width="1470" height="956" alt="4a" src="https://github.com/user-attachments/assets/f45406c2-c033-497e-b40c-e790f4c80adf" />
+<img width="1449" height="501" alt="4b" src="https://github.com/user-attachments/assets/b3e39f7d-9c35-42f6-890f-44fba472d027" />
+
+<img width="1459" height="493" alt="5a" src="https://github.com/user-attachments/assets/b693e170-4a0a-415e-b34f-604836bce11b" />
 
 
 ### 5. Pengujian CRUD
-<img width="1470" height="956" alt="5a" src="https://github.com/user-attachments/assets/900dbfc5-aaf0-4278-bc41-7a5d58a0ca5b" />
+<img width="1460" height="508" alt="Tangkapan Layar 2026-12-14 pukul 00 39 29" src="https://github.com/user-attachments/assets/ce167d6a-0d8a-46df-b592-62ae8d4662b1" />
 
-<img width="1470" height="956" alt="5b" src="https://github.com/user-attachments/assets/8bf8ab6e-4d65-4582-b16d-481c7e096e1f" />
-
+<img width="1456" height="533" alt="5b" src="https://github.com/user-attachments/assets/4c3231a5-52d8-4eed-933d-6945762758a1" />
 
 ## Kendala dan Cara Mengatasinya
 - **HTTP Error 500 saat mengakses halaman:** terjadi akibat deklarasi fungsi yang terduplikasi serta pemanggilan `header.php`/`footer.php` di dalam file view maupun rute yang belum terdaftar. Diatasi dengan merapikan fungsi di `helpers/functions.php`, menghapus `require` template ganda di dalam view, dan mendaftarkan rute di `index.php`.
